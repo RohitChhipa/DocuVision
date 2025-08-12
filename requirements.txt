@@ -1,0 +1,9 @@
+streamlit
+easyocr
+pdf2image
+python-docx
+transformers
+sentencepiece
+deep-translator
+torch
+Pillow
